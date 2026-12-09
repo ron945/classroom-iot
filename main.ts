@@ -21,7 +21,7 @@ KSRobot_IOT.IOT_Config.STATION
 let strip = neopixel.create(DigitalPin.P16, 4, NeoPixelMode.RGB)
 strip.setBrightness(40)
 strip.showColor(neopixel.colors(NeoPixelColors.Blue))
-警告門檻 = 32
+警告門檻 = 30
 let 警告狀態 = 0
 basic.forever(function () {
     if (KSRobot_IOT.Wifi_Connection()) {
